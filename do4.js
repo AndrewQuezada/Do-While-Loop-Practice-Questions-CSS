@@ -1,0 +1,10 @@
+//Question 4: Sum of Numbers 1 to 20
+let sum = 0;
+let i=1;
+do{
+    sum=sum+i;
+    console.log(sum);
+    i++;
+}while(i<=20);
+
+ 
